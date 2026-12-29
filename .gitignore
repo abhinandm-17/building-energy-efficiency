@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.env
+*.zip
+energy_efficiency_data.csv
+.ipynb_checkpoints/
